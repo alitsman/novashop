@@ -8,7 +8,9 @@ Web shop built as a test automation target. Three independent npm packages, no r
 - `.github/workflows/`: CI; `docs/test-strategy.md`: test layers and merge gate
 
 ## Checks and tests
+
 Run from inside the package folder.
+
 - `npm run check` in `backend/` and `frontend/`: lint, format check, build
 - `npm run check` in `automation/`: typecheck, lint, format check, test tag check
 - `npm run test:ui` in `automation/`: isolated UI tests, no database needed
@@ -16,12 +18,15 @@ Run from inside the package folder.
 - Docker alternative: see "Run the tests in Docker" in README.md
 
 ## Test database
+
 Automated tests and test setup use only novashop_test. Never run migrations, seeds or database resets against any other database as part of testing.
+
 - Use `npm run migrate:test`, `seed:test` and `db:reset:test` in `backend/`. Never use the plain `migrate` or `seed` scripts for tests.
 - `backend/src/db/testDatabaseGuard.ts` refuses any other database name.
 - Local connection string: `.env.test` in the repo root (see README.md, "Run the tests with Node.js").
 
 ## Working rules
+
 - Work in a separate branch named `NOVA-123-short-description` (Jira key first).
 - PR title: `NOVA-123: short description`.
 - Before opening a PR, run `npm run check` in every changed package, plus the tests that cover the change.
@@ -30,20 +35,25 @@ Automated tests and test setup use only novashop_test. Never run migrations, see
 - Do only what was asked. Suggest extra work, don't do it.
 
 ## Jira
+
 - Create Jira Stories or tasks only after a human has explicitly approved the proposed breakdown.
 - Never edit the description or fields of an existing Epic or Story. Use comments for analysis, questions and decisions.
 - Never delete Jira issues.
 
 ## Approvals
+
 - Never approve your own work. Only a human approves requirements, plans, task breakdowns, PRs and final results.
 - Never move a Jira issue into a status that only a human may set.
 
 ## Never
+
 - Turn off or weaken checks (lint, format, typecheck, tag check, the test database guard).
 - Add retries to the merge gate. Pull requests run with `--retries=0` on purpose.
 - Edit anything in `.github/`.
 - Read `.env` files.
+- Import app source code or backend schemas into `automation/`. Tests check the API as an outside client.
 
 ## How to report
+
 - Say which files you actually read. Don't present search results as files you read.
 - Separate verified facts from assumptions.
