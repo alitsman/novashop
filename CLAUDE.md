@@ -39,6 +39,7 @@ Automated tests and test setup use only novashop_test. Never run migrations, see
 - Create Jira Stories or tasks only after a human has explicitly approved the proposed breakdown.
 - Never edit the description or fields of an existing Epic or Story. Use comments for analysis, questions and decisions.
 - Never delete Jira issues.
+- Before writing any Jira comment, use the jira-comment skill.
 
 ## Approvals
 

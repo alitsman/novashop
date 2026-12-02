@@ -1,0 +1,35 @@
+---
+name: jira-comment
+description: Format for every comment the agent posts on a Jira issue (analysis, review response, correction), with a collapsed Agent checkpoint block. Use before writing any Jira comment.
+---
+
+# Jira comment format
+
+## Structure
+
+When you post a Jira comment, use this structure. Post no more than one comment per run.
+
+1. Header: type and version, for example "Analysis v2", "Review response", "Correction".
+2. Reply line, when you reply to a specific comment:
+   - a real Jira mention of that comment's author (use the account ID from that comment, never plain "@" text);
+   - a link to that comment with the short text "<KEY> comment <ID>". Address format, verified on this site: https://<site>/jira/browse/<KEY>?focusedCommentId=<ID>
+     Reply to the comment you are answering, not automatically to the latest one in the feed.
+3. Body for the human: short and to the point.
+4. A collapsed expand block titled "Agent checkpoint vN - technical context".
+
+## Checkpoint fields
+
+- Decisions: what the human decided, each with a link to the comment.
+- Open questions: ID and one line each.
+- Current proposal: for example the proposed Stories.
+- Changed since the previous version.
+- Last processed comment: ID and time.
+- Repo commit: output of `git rev-parse HEAD`, and whether there are uncommitted changes.
+- Checked scope: folders and files you read, searches you ran.
+
+## Rules
+
+- Never edit or delete existing comments. Corrections go in a new comment.
+- The checkpoint must keep all previously approved decisions and unresolved questions. Never replace them with only the latest run's findings.
+- No secrets, tokens or personal data in a comment or checkpoint. Jira notifications show the checkpoint text.
+- If the tool cannot make a real mention, a link or an expand block, stop and say so. Do not fake them with plain text.
