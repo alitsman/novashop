@@ -11,17 +11,29 @@ When you post a Jira comment, use this structure. Post no more than one comment 
 
 1. Header: type and version, for example "Analysis v2", "Review response", "Correction".
 2. Reply line, when you reply to a specific comment:
-   - a real Jira mention of that comment's author (use the account ID from that comment, never plain "@" text);
-   - a link to that comment with the short text "<KEY> comment <ID>". Address format, verified on this site: https://<site>/jira/browse/<KEY>?focusedCommentId=<ID>
-     Reply to the comment you are answering, not automatically to the latest one in the feed.
+   - A real Jira mention of that comment's author (use the account ID from that comment, never plain "@" text).
+   - A link to that comment with the short text "<KEY> comment <ID>". Address format, verified on this site: `https://<site>/jira/browse/<KEY>?focusedCommentId=<ID>`.
+   - Reply to the comment you are answering, not automatically to the latest one in the feed.
 3. Body for the human: short and to the point.
 4. A collapsed expand block titled "Agent checkpoint vN - technical context".
 
 ## Checkpoint fields
 
-- Decisions: what the human decided, each with a link to the comment.
+- Decisions and sources:
+  - For each decision or finding taken from a comment, record:
+    - ID.
+    - Status: `active`, `superseded`, or `needs revalidation`.
+    - Source comment ID.
+    - Author account ID.
+    - Exact quote from the comment on which the decision or finding is based.
+    - Comment's `updated` value, or `not edited`.
+  - For a superseded decision or finding, also record:
+    - Replacing comment ID.
+    - Exact quote from the replacing comment.
+  - Keep the original source for traceability.
+- Changelog position: how many changelog entries of the issue are already processed.
 - Open questions: ID and one line each.
-- Current proposal: for example the proposed Stories.
+- Current proposal: for example, the proposed Stories.
 - Changed since the previous version.
 - Last processed comment: ID and time.
 - Repo commit: output of `git rev-parse HEAD`, and whether there are uncommitted changes.
