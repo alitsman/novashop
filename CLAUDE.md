@@ -45,6 +45,7 @@ The Jira process rules live in the project skills (for example `/analyze-epic`).
 ## Approvals
 
 - Never approve your own work. Only a human approves requirements, plans, task breakdowns, PRs and final results.
+- A readiness check run by a project skill (for example "Readiness check passed") is not an approval. It only confirms that what the human approved is complete and unchanged.
 
 ## Never
 
