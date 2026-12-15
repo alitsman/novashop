@@ -36,15 +36,15 @@ Automated tests and test setup use only novashop_test. Never run migrations, see
 
 ## Jira
 
-- Create Jira Stories or tasks only after a human has explicitly approved the proposed breakdown.
-- Never edit the description or fields of an existing Epic or Story. Use comments for analysis, questions and decisions.
+The Jira process rules live in the project skills (for example `/analyze-epic`). Work in Jira only through them.
+
 - Never delete Jira issues.
-- Before writing any Jira comment, use the jira-comment skill.
+- Never edit the description or fields of an existing Epic or Story. Suggest changes in a comment.
+- Change an issue's status only when a project skill tells you to. Never move an issue into a status that only a human may set.
 
 ## Approvals
 
 - Never approve your own work. Only a human approves requirements, plans, task breakdowns, PRs and final results.
-- Never move a Jira issue into a status that only a human may set.
 
 ## Never
 
