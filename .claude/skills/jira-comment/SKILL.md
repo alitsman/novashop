@@ -32,7 +32,7 @@ When you post a Jira comment, use this structure. Post no more than one comment 
     - Exact quote from the replacing comment.
   - Keep the original source for traceability.
 - Open questions: ID, one line each, blocking or not.
-- Current proposal: Proposal ID and the whole Stories list S1...Sn.
+- Current proposal: Proposal ID, the ID of the comment where it was published, and the whole Stories list S1...Sn. If the Proposal is in this comment, write "this comment": the real ID is known only after posting, so the next checkpoint records it.
 - Proposed description edits: number and status (`open`, `applied`, `skipped`).
 - Agreed, not yet in the description: one line each.
 - Changed since the previous version.
@@ -44,8 +44,9 @@ When you post a Jira comment, use this structure. Post no more than one comment 
 
 ## Final check passed: extra fields
 
-- Approved Proposal ID and its Stories S1...Sn.
+- Approved Proposal ID, the ID of the comment where it was published, and its Stories S1...Sn.
 - Approved description: its exact current text.
+- After a restore from Reopen: the ID of the previous approved Proposal it repeats.
 - Input snapshot, as above.
 
 ## Rules

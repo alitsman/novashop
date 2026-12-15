@@ -37,6 +37,7 @@ Find your latest comment with an "Agent checkpoint" block.
   - Too small for an Epic, or already done: recommend changing the type or closing it, with facts and files. Do not propose a clone Story. An Epic with an empty Stories list is never ready for approval.
   - Otherwise: full analysis, sections 5-13.
 - **Checkpoint found:** compare its input snapshot with the current state (section 4).
+  - Your latest comment is a Stop: never recover a transition from it. Nothing changed: follow the Stop rule in section 1. Something changed: revision.
   - Nothing changed, and the changelog has no "Analysis posted" transition after that checkpoint: the previous run crashed between the comment and the transition. Do only "Analysis posted". No new comment.
   - Nothing changed, and "Analysis posted" was done after it: the human sent it back without new input. Post a short comment "No new input since <your latest comment>" and do "Analysis posted".
   - Something changed: revision. Work only on what changed. Keep the rest of the checkpoint unless the changes affect it. Do not repeat the full analysis.
