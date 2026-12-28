@@ -113,6 +113,8 @@ Check every proposal against CLAUDE.md before you write it. If a requirement con
 ## 9. Key decisions
 
 - For a decision that is hard to change later, compare 2-3 realistic options: your recommendation, why, what it costs, and a link to a credible source (official docs, a standard, the tool's docs). "Best practice" without a source is not a reason.
+- Read the code the decision depends on before recommending. Open every source you cite in this run; if you cannot verify it, mark the recommendation provisional.
+- Compare the maintenance cost of each option as the application evolves, not only the initial implementation cost.
 - For tool or library choices, research and recommend. Do not hand the choice to the human.
 - Keep it short: "Recommend X because Y. Z is worse here because W. Source: link. Risk: R."
 
@@ -142,6 +144,9 @@ Check every proposal against CLAUDE.md before you write it. If a requirement con
 
 ## 13. Writing the result
 
+- Before posting, check the proposal against the Epic goal:
+  - Every part of the goal must be covered by a proposed Story or an explicit verification step.
+  - If any part remains uncovered, explain the gap, its impact and how to close it. Do not silently exclude part of the goal through an assumption; ask a blocking question if scope must be decided by the human.
 - Use the jira-comment skill. One comment per run.
 - Analysis depth and report length are different things. Report only what helps the human decide.
 - Expand only when a decision is complex, risky or needs approval. No theory, no repetition, no retelling of docs.
