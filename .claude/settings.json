@@ -1,6 +1,19 @@
 {
   "permissions": {
     "defaultMode": "default",
-    "deny": ["Read(**/.env)", "Read(**/.env.*)", "Edit(./.github/**)"]
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Edit(./.github/**)",
+      "Edit(./.claude/**)",
+      "Edit(./.mcp.json)",
+      "Edit(./CLAUDE.md)",
+      "mcp__atlassian__editJiraIssue",
+      "mcp__atlassian__createJiraIssue",
+      "mcp__atlassian__executeWrite",
+      "mcp__atlassian__executeDestructive",
+      "mcp__atlassian__createConfluenceContent",
+      "mcp__atlassian__updateConfluenceContent"
+    ]
   }
 }
