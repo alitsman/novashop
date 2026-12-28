@@ -167,6 +167,7 @@ The check passes only if all of these are true:
 1. There is a latest Proposal vN, and the human approved exactly this one. After it the human added no new input:
    - no comments with answers, decisions or change requests ("remove S2"). A comment that only approves or thanks is not input;
    - no description changes except cosmetic ones: formatting, typos, same meaning. In doubt, treat a change as a change of meaning.
+   - applying a description edit that the latest Proposal itself proposed, with the same meaning, is not new input.
 2. No open blocking questions.
 3. The list "Agreed, not yet in the description" is empty, and the description contains everything agreed, by meaning.
 4. The code in the checked folders has not changed in a way that breaks the analysis facts.
