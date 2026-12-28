@@ -16,6 +16,8 @@ When you post a Jira comment, use this structure. Post no more than one comment 
    - Reply to the comment you are answering, not automatically to the latest one in the feed.
 3. Body for the human: short and to the point. While the list "Agreed, not yet in the description" is not empty, show it in the body.
 4. A collapsed expand block titled "Agent checkpoint vN - technical context".
+   - Post the whole comment with `contentFormat: html`. Markdown cannot carry an expand block.
+   - Expand block syntax, verified on this site: `<details><summary>Agent checkpoint vN - technical context</summary> ... </details>`
 
 ## Checkpoint fields
 
