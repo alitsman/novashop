@@ -135,6 +135,7 @@ Check every proposal against CLAUDE.md before you write it. If a requirement con
 - For each Story: the result, how it serves the Epic goal, how we know it is done, dependencies.
 - Prefer a small end-to-end first Story when it can prove the approach and gives value on its own. Explain exceptions.
 - If research must come first, propose a spike and say why.
+- For each Story, list the open points to clarify in Story analysis, with your recommendation, if there are any.
 - If the human already created a Story under this Epic, match it to the proposal. Do not duplicate it and do not edit its text.
 
 ## 12. Risks and out of scope
@@ -144,9 +145,7 @@ Check every proposal against CLAUDE.md before you write it. If a requirement con
 
 ## 13. Writing the result
 
-- Before posting, check the proposal against the Epic goal:
-  - Every part of the goal must be covered by a proposed Story or an explicit verification step.
-  - If any part remains uncovered, explain the gap, its impact and how to close it. Do not silently exclude part of the goal through an assumption; ask a blocking question if scope must be decided by the human.
+- Before posting, run `.claude/checklists/EPIC_READY.md`.
 - Use the jira-comment skill. One comment per run.
 - Analysis depth and report length are different things. Report only what helps the human decide.
 - Expand only when a decision is complex, risky or needs approval. No theory, no repetition, no retelling of docs.
@@ -168,7 +167,7 @@ The check passes only if all of these are true:
    - no comments with answers, decisions or change requests ("remove S2"). A comment that only approves or thanks is not input;
    - no description changes except cosmetic ones: formatting, typos, same meaning. In doubt, treat a change as a change of meaning.
    - applying a description edit that the latest Proposal itself proposed, with the same meaning, is not new input.
-2. No open blocking questions.
+2. Every check in `.claude/checklists/EPIC_READY.md` is PASS. Put the table in the verdict.
 3. The list "Agreed, not yet in the description" is empty, and the description contains everything agreed, by meaning.
 4. The code in the checked folders has not changed in a way that breaks the analysis facts.
 
