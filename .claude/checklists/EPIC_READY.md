@@ -27,4 +27,5 @@ Run this check in analyze-epic on your draft Proposal before you publish it, and
    - Every R is covered by Stories, or, for a constraint, by the check that verifies it. Partial coverage names the part, and the parts together cover the whole R.
    - Every Story has boundaries. A shared constraint may be covered by several Stories, each in its own context. When an R is split into parts, the parts together cover the whole R and no work is done twice without a reason.
    - After the first approval, no R or S number is reused or moved to a different requirement or Story.
-     PASS: all of the above.
+
+   PASS: all of the above.
