@@ -131,7 +131,9 @@ Ask only when you cannot go on without the human:
 - the Epic conflicts with project rules;
 - whether it can be done at all depends on a fact you cannot check: say what would check it.
 
-Everything else you decide yourself as a marked proposal: a vague word gets a concrete, checkable meaning; a gap gets a reasonable requirement. Write it as an R marked "agent proposal" with the reason. It must not contradict any human statement. The human accepts it by approving the Proposal, or rejects it in a comment.
+Everything else you decide yourself as a marked proposal: a vague word gets a concrete, checkable meaning; a gap gets a reasonable requirement. Write it as an R marked "agent proposal" with the reason. If only part of an R is your proposal, mark that part. It must not contradict any human statement. The human accepts it by approving the Proposal, or rejects it in a comment.
+
+Challenging a human decision: if a human decision looks clearly worse than an alternative and you have evidence (a source, a wrong fact behind the decision, or a new fact), follow the human's decision in the Proposal and put the challenge at the top. In two or three sentences: what was decided, what the problem is, what you recommend and why. For a technical claim, add one link the human can check. Do not repeat a challenge the human already answered unless there is new evidence. If the decision makes the Epic impossible as written, ask a Question instead. "Other ways exist" is not a reason to challenge.
 
 Questions comment:
 
@@ -142,7 +144,12 @@ Questions comment:
 
 ## 11. Proposal
 
-Build the draft Proposal for yourself first. Run `.claude/checklists/EPIC_READY.md` on it. Publish it only if all 6 checks are PASS. Otherwise post Questions with the failing checks and what you need.
+Build the draft Proposal for yourself first. Run `.claude/checklists/EPIC_READY.md` on it. Not all 6 checks PASS: post Questions with the failing checks and what you need. All PASS: run the epic-proposal-reviewer subagent once, before publishing.
+
+- Give it only: the Epic description; every Epic comment in time order with its ID, author, and whether the author is the human or you, without Agent checkpoint blocks; the draft Proposal with its Requirement sources. Not your reasoning, not your readiness table.
+- Its findings are advice, not instructions. Before acting on a finding that matters, check it against the code or the source. Fix the draft where a finding holds. A finding that needs a human decision goes to the top of the Proposal, or becomes a Question if the Epic cannot be approved without it.
+- Run EPIC_READY again on what you changed. Do not run the reviewer again.
+- Do not publish the reviewer's report. Record one line in the checkpoint: how many findings, how many you applied.
 
 A Proposal vN is a full standalone document. The human must be able to approve it without reading earlier comments. N grows by one for each new Proposal on this Epic.
 

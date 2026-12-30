@@ -18,7 +18,7 @@ When you post a Jira comment, use this structure. Post no more than one comment 
    - A real Jira mention of that comment's author (use the account ID from that comment, never plain "@" text).
    - A link to that comment with the short text "<KEY> comment <ID>". Address format, verified on this site: `https://<site>/jira/browse/<KEY>?focusedCommentId=<ID>`.
    - Reply to the comment you are answering, not automatically to the latest one in the feed.
-3. Body for the human: short and to the point.
+3. Body for the human: short and to the point. Bold (`<strong>`) only what needs the human's decision: each question in Questions; in a Proposal, the agent proposals and challenges put at the top. Nothing else is bold.
 4. A collapsed expand block titled "Agent checkpoint vN - technical context".
    - Post the whole comment with `contentFormat: html`. Markdown cannot carry an expand block.
    - Expand block syntax, verified on this site: `<details><summary>Agent checkpoint vN - technical context</summary> ... </details>`
@@ -57,6 +57,7 @@ When you post a Jira comment, use this structure. Post no more than one comment 
   - Last processed comment: ID and time.
   - Repo commit: output of `git rev-parse HEAD`, and whether there are uncommitted changes.
 - Checked scope: folders and files you read, searches you ran.
+- Reviewer (Proposal only): how many findings, how many you applied.
 
 ## Final check passed
 
