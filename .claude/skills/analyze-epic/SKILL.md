@@ -149,7 +149,7 @@ Build the draft Proposal for yourself first. Run `.claude/checklists/EPIC_READY.
 - Give it only: the Epic description; every Epic comment in time order with its ID, author, and whether the author is the human or you, without Agent checkpoint blocks; the draft Proposal with its Requirement sources. Not your reasoning, not your readiness table.
 - Its findings are advice, not instructions. Before acting on a finding that matters, check it against the code or the source. Fix the draft where a finding holds. A finding that needs a human decision goes to the top of the Proposal, or becomes a Question if the Epic cannot be approved without it.
 - Run EPIC_READY again on what you changed. Do not run the reviewer again.
-- Do not publish the reviewer's report. Record one line in the checkpoint: how many findings, how many you applied.
+- Do not publish the reviewer's report. In the checkpoint, record each finding in one line: a short title, and what you changed (R or S) or why you did not.
 
 A Proposal vN is a full standalone document. The human must be able to approve it without reading earlier comments. N grows by one for each new Proposal on this Epic.
 

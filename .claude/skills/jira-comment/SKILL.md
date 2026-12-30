@@ -57,7 +57,7 @@ When you post a Jira comment, use this structure. Post no more than one comment 
   - Last processed comment: ID and time.
   - Repo commit: output of `git rev-parse HEAD`, and whether there are uncommitted changes.
 - Checked scope: folders and files you read, searches you ran.
-- Reviewer (Proposal only): how many findings, how many you applied.
+- Reviewer (Proposal only): one line per finding: a short title, and what you changed (R or S) or why you did not.
 
 ## Final check passed
 
